@@ -1,0 +1,1262 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>个体户商家参与抖音商城 618 活动指南</title>
+  <style>
+    :root {
+      --bg: #f7f3ef;
+      --surface: #fffaf6;
+      --surface-strong: #ffffff;
+      --ink: #221918;
+      --muted: #6f605d;
+      --line: #eaded7;
+      --brand: #fe2c55;
+      --brand-dark: #c7183b;
+      --brand-soft: #ffe4ea;
+      --gold: #b9802f;
+      --gold-soft: #fff0d6;
+      --green: #157a57;
+      --green-soft: #e5f6ef;
+      --danger: #9e1b32;
+      --danger-soft: #ffe7ec;
+      --shadow: 0 24px 70px rgba(46, 24, 18, 0.12);
+      --radius-lg: 28px;
+      --radius-md: 18px;
+      --radius-sm: 12px;
+      --max: 1180px;
+      color-scheme: light;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at top left, rgba(254, 44, 85, 0.13), transparent 34rem),
+        linear-gradient(180deg, #fff8f2 0%, var(--bg) 42%, #f1ebe5 100%);
+      line-height: 1.72;
+      text-wrap: pretty;
+    }
+
+    a {
+      color: var(--brand-dark);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(254, 44, 85, 0.35);
+    }
+
+    a:hover {
+      color: var(--brand);
+      border-bottom-color: var(--brand);
+    }
+
+    .page {
+      min-height: 100vh;
+    }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: 64px 24px 44px;
+      background:
+        linear-gradient(135deg, rgba(34, 25, 24, 0.96), rgba(75, 21, 30, 0.92)),
+        linear-gradient(90deg, var(--brand), #111);
+      color: #fff;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      right: -120px;
+      top: -150px;
+      width: 430px;
+      height: 430px;
+      border-radius: 50%;
+      background: rgba(254, 44, 85, 0.45);
+      filter: blur(8px);
+    }
+
+    .hero-inner,
+    .section,
+    .nav-inner {
+      width: min(var(--max), 100%);
+      margin: 0 auto;
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(280px, 0.65fr);
+      gap: 36px;
+      align-items: end;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin: 0 0 18px;
+      padding: 8px 12px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.08);
+      color: rgba(255, 255, 255, 0.84);
+      font-size: 13px;
+      letter-spacing: 0.08em;
+    }
+
+    h1 {
+      margin: 0;
+      max-width: 780px;
+      font-size: clamp(36px, 5vw, 68px);
+      line-height: 1.06;
+      letter-spacing: -0.05em;
+    }
+
+    .hero-lead {
+      max-width: 760px;
+      margin: 24px 0 0;
+      color: rgba(255, 255, 255, 0.8);
+      font-size: clamp(17px, 2vw, 21px);
+    }
+
+    .hero-card {
+      padding: 24px;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: var(--radius-lg);
+      background: rgba(255, 255, 255, 0.08);
+      box-shadow: 0 18px 60px rgba(0, 0, 0, 0.22);
+      backdrop-filter: blur(18px);
+    }
+
+    .hero-card strong {
+      display: block;
+      margin-bottom: 10px;
+      font-size: 15px;
+      color: #fff;
+    }
+
+    .hero-card p {
+      margin: 0;
+      color: rgba(255, 255, 255, 0.78);
+      font-size: 14px;
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    .hero-stat {
+      padding: 14px 10px;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.09);
+      text-align: center;
+    }
+
+    .hero-stat span {
+      display: block;
+      color: #fff;
+      font-size: 22px;
+      font-weight: 800;
+      line-height: 1.1;
+    }
+
+    .hero-stat small {
+      color: rgba(255, 255, 255, 0.68);
+      font-size: 12px;
+    }
+
+    .sticky-nav {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      border-bottom: 1px solid var(--line);
+      background: rgba(255, 250, 246, 0.88);
+      backdrop-filter: blur(18px);
+    }
+
+    .nav-inner {
+      display: flex;
+      gap: 10px;
+      overflow-x: auto;
+      padding: 12px 24px;
+      scrollbar-width: none;
+    }
+
+    .nav-inner::-webkit-scrollbar {
+      display: none;
+    }
+
+    .nav-inner a {
+      flex: 0 0 auto;
+      padding: 8px 12px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: var(--surface);
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .nav-inner a:hover {
+      background: var(--brand-soft);
+      color: var(--brand-dark);
+    }
+
+    main {
+      padding: 38px 24px 72px;
+    }
+
+    .section {
+      margin-top: 26px;
+      scroll-margin-top: 78px;
+    }
+
+    .panel {
+      padding: clamp(22px, 3vw, 34px);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      background: rgba(255, 250, 246, 0.9);
+      box-shadow: var(--shadow);
+    }
+
+    .section-head {
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+      justify-content: space-between;
+      margin-bottom: 22px;
+    }
+
+    .section-kicker {
+      margin: 0 0 8px;
+      color: var(--brand-dark);
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: clamp(26px, 3vw, 42px);
+      line-height: 1.15;
+      letter-spacing: -0.04em;
+    }
+
+    h3 {
+      margin: 0 0 12px;
+      font-size: 21px;
+      line-height: 1.3;
+    }
+
+    p {
+      margin: 0 0 14px;
+    }
+
+    .muted {
+      color: var(--muted);
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      min-height: 30px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--brand-soft);
+      color: var(--brand-dark);
+      font-size: 13px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .grid {
+      display: grid;
+      gap: 16px;
+    }
+
+    .grid.two {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .grid.three {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .grid.four {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .card {
+      padding: 20px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      background: var(--surface-strong);
+    }
+
+    .card strong {
+      display: block;
+      margin-bottom: 7px;
+      font-size: 18px;
+    }
+
+    .card p,
+    .card li {
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .decision {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 14px;
+    }
+
+    .decision .card {
+      position: relative;
+      overflow: hidden;
+      min-height: 166px;
+      border-color: rgba(254, 44, 85, 0.18);
+    }
+
+    .decision .card::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto;
+      height: 5px;
+      background: linear-gradient(90deg, var(--brand), #ff8aa0);
+    }
+
+    .timeline {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(150px, 1fr));
+      gap: 12px;
+      overflow-x: auto;
+      padding-bottom: 4px;
+    }
+
+    .stage {
+      min-width: 160px;
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      background: linear-gradient(180deg, #fff, #fff7f2);
+    }
+
+    .stage .date {
+      display: inline-block;
+      margin-bottom: 12px;
+      padding: 4px 9px;
+      border-radius: 999px;
+      background: var(--brand);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .stage strong {
+      display: block;
+      margin-bottom: 8px;
+      font-size: 17px;
+    }
+
+    .stage p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .play-card {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 16px;
+      align-items: start;
+    }
+
+    .num {
+      display: grid;
+      place-items: center;
+      width: 42px;
+      height: 42px;
+      border-radius: 14px;
+      background: var(--ink);
+      color: #fff;
+      font-weight: 900;
+    }
+
+    .link-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .link-card {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      min-height: 190px;
+      padding: 20px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      background: #fff;
+    }
+
+    .link-card strong {
+      font-size: 18px;
+      line-height: 1.3;
+    }
+
+    .link-card p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .link-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: auto;
+    }
+
+    .pill-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 34px;
+      padding: 7px 12px;
+      border: 1px solid rgba(254, 44, 85, 0.22);
+      border-radius: 999px;
+      background: var(--brand-soft);
+      color: var(--brand-dark);
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    .pill-link.neutral {
+      border-color: var(--line);
+      background: #fff8f4;
+      color: var(--muted);
+    }
+
+    .route {
+      padding: 10px 12px;
+      border-radius: 12px;
+      background: #f8f1ec;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.6;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      background: #fff;
+    }
+
+    table {
+      width: 100%;
+      min-width: 720px;
+      border-collapse: collapse;
+    }
+
+    th,
+    td {
+      padding: 14px 16px;
+      border-bottom: 1px solid var(--line);
+      text-align: left;
+      vertical-align: top;
+      font-size: 14px;
+    }
+
+    th {
+      background: #fff3f5;
+      color: var(--danger);
+      font-weight: 800;
+    }
+
+    tr:last-child td {
+      border-bottom: 0;
+    }
+
+    .callout {
+      padding: 18px 20px;
+      border-radius: var(--radius-md);
+      border: 1px solid rgba(185, 128, 47, 0.28);
+      background: var(--gold-soft);
+      color: #604117;
+    }
+
+    .callout.danger {
+      border-color: rgba(158, 27, 50, 0.24);
+      background: var(--danger-soft);
+      color: var(--danger);
+    }
+
+    .callout.success {
+      border-color: rgba(21, 122, 87, 0.24);
+      background: var(--green-soft);
+      color: var(--green);
+    }
+
+    .checklist {
+      display: grid;
+      gap: 12px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .checklist li {
+      display: grid;
+      grid-template-columns: 24px 1fr;
+      gap: 10px;
+      align-items: start;
+      padding: 12px 14px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: #fff;
+      color: var(--muted);
+    }
+
+    .checklist li::before {
+      content: "";
+      width: 10px;
+      height: 10px;
+      margin-top: 8px;
+      border-radius: 50%;
+      background: var(--brand);
+      box-shadow: 0 0 0 5px var(--brand-soft);
+    }
+
+    .day-plan {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .day-plan .card {
+      background: linear-gradient(180deg, #fff, #fff9f4);
+    }
+
+    .metric-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .metric {
+      display: grid;
+      grid-template-columns: 110px 1fr;
+      gap: 14px;
+      padding: 15px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      background: #fff;
+    }
+
+    .metric strong {
+      color: var(--ink);
+    }
+
+    .metric span {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .final-plan {
+      background:
+        linear-gradient(135deg, rgba(254, 44, 85, 0.1), rgba(185, 128, 47, 0.1)),
+        #fff;
+    }
+
+    .steps {
+      counter-reset: step;
+      display: grid;
+      grid-template-columns: repeat(7, minmax(110px, 1fr));
+      gap: 10px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .steps li {
+      counter-increment: step;
+      position: relative;
+      padding: 42px 12px 14px;
+      min-height: 122px;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.78);
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .steps li::before {
+      content: counter(step);
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      display: grid;
+      place-items: center;
+      width: 24px;
+      height: 24px;
+      border-radius: 8px;
+      background: var(--brand);
+      color: #fff;
+      font-weight: 900;
+      font-size: 13px;
+    }
+
+    .footer {
+      max-width: var(--max);
+      margin: 34px auto 0;
+      padding: 22px 24px;
+      color: var(--muted);
+      font-size: 13px;
+      text-align: center;
+    }
+
+    .print-button {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 30;
+      border: 0;
+      border-radius: 999px;
+      padding: 13px 18px;
+      background: var(--ink);
+      color: #fff;
+      font: inherit;
+      font-size: 14px;
+      font-weight: 800;
+      box-shadow: 0 14px 30px rgba(34, 25, 24, 0.22);
+      cursor: pointer;
+    }
+
+    .print-button:hover {
+      background: var(--brand-dark);
+    }
+
+    @media (max-width: 920px) {
+      .hero-inner,
+      .grid.two,
+      .grid.three,
+      .grid.four,
+      .link-grid,
+      .decision,
+      .day-plan,
+      .metric-list {
+        grid-template-columns: 1fr;
+      }
+
+      .steps {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 640px) {
+      .hero {
+        padding-top: 42px;
+      }
+
+      h1 {
+        font-size: clamp(31px, 9vw, 40px);
+        line-height: 1.12;
+      }
+
+      .hero-card {
+        padding: 18px;
+      }
+
+      main {
+        padding-left: 14px;
+        padding-right: 14px;
+      }
+
+      .panel {
+        border-radius: 22px;
+      }
+
+      .steps {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-stats {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 8px;
+      }
+
+      .hero-stat {
+        padding: 12px 6px;
+      }
+
+      .hero-stat span {
+        font-size: 20px;
+      }
+
+      .metric {
+        grid-template-columns: 1fr;
+      }
+
+      .print-button {
+        display: none;
+      }
+    }
+
+    @media print {
+      body {
+        background: #fff;
+      }
+
+      .sticky-nav,
+      .print-button {
+        display: none;
+      }
+
+      .hero {
+        color: #111;
+        background: #fff;
+        padding: 20px 0;
+      }
+
+      .hero-card,
+      .panel,
+      .card,
+      .stage,
+      .table-wrap {
+        box-shadow: none;
+      }
+
+      .hero-card {
+        color: #111;
+        border-color: #ddd;
+        background: #fff;
+      }
+
+      .hero-card strong,
+      .hero-stat span {
+        color: #111;
+      }
+
+      .hero-card p,
+      .hero-stat small,
+      .hero-lead {
+        color: #555;
+      }
+
+      a {
+        color: #111;
+        border: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <div class="hero-inner">
+        <div>
+          <p class="eyebrow">抖音商城 618 · 个体户商家作战手册</p>
+          <h1>不要把活动做复杂，先把能成交、能发货、能售后的商品打透。</h1>
+          <p class="hero-lead">这份指南根据飞书 Wiki《抖音电商618大促及新商政策宣讲》整理，面向个体户/小商家，重点保留报名、选品、定价、内容、履约和风险控制。</p>
+        </div>
+        <aside class="hero-card">
+          <strong>最小可执行结论</strong>
+          <p>选 1-3 个现货、有毛利、有价格竞争力的主推款，完成 618 立减折扣或一件直降报名，围绕直播、短视频和商品卡跑通闭环。</p>
+          <div class="hero-stats">
+            <div class="hero-stat"><span>5.15</span><small>活动开启</small></div>
+            <div class="hero-stat"><span>15%</span><small>立减示例</small></div>
+            <div class="hero-stat"><span>70</span><small>体验分门槛</small></div>
+          </div>
+        </aside>
+      </div>
+    </header>
+
+    <nav class="sticky-nav" aria-label="页面导航">
+      <div class="nav-inner">
+        <a href="#decision">报名判断</a>
+        <a href="#timeline">活动节奏</a>
+        <a href="#play">核心玩法</a>
+        <a href="#signup">报名入口</a>
+        <a href="#price">价格规则</a>
+        <a href="#supply">选品供给</a>
+        <a href="#content">直播短视频</a>
+        <a href="#new-merchant">新商权益</a>
+        <a href="#checklist">行动清单</a>
+        <a href="#risk">风险红线</a>
+      </div>
+    </nav>
+
+    <main>
+      <section id="decision" class="section panel">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Decision</p>
+            <h2>先判断你该不该报名</h2>
+          </div>
+          <span class="badge">先算账，再报名</span>
+        </div>
+        <div class="decision">
+          <article class="card">
+            <strong>有现货和库存</strong>
+            <p>活动流量会放大成交，也会放大缺货风险。没有稳定现货，不建议报主推爆款。</p>
+          </article>
+          <article class="card">
+            <strong>能接受让利成本</strong>
+            <p>立减、直降、包邮、退货、投流都要计入真实毛利，不要只看 GMV。</p>
+          </article>
+          <article class="card">
+            <strong>能守住履约和售后</strong>
+            <p>体验分、退款率、客诉和违规会直接影响活动资格、流量和奖励。</p>
+          </article>
+        </div>
+        <div class="callout success" style="margin-top:16px;">
+          结论：如果库存、价格、履约、售后都可控，建议报名；如果任何一项明显不稳，先收缩 SKU，别盲目追求全玩法覆盖。
+        </div>
+      </section>
+
+      <section id="timeline" class="section panel">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Timeline</p>
+            <h2>618 活动节奏</h2>
+          </div>
+          <span class="badge">5 月 15 日 0 点开启</span>
+        </div>
+        <div class="timeline">
+          <div class="stage">
+            <span class="date">5.15 - 5.20</span>
+            <strong>抢先购 + 520</strong>
+            <p>做好 520 用户触达和礼赠供给，适合礼品、节日心智商品。</p>
+          </div>
+          <div class="stage">
+            <span class="date">5.21 - 5.26</span>
+            <strong>平销期 1</strong>
+            <p>覆盖品类营销活动，保持稳定销售和内容供给。</p>
+          </div>
+          <div class="stage">
+            <span class="date">5.27 - 6.3</span>
+            <strong>开门红</strong>
+            <p>承接传统营销节点，重点打核心品类和主推款。</p>
+          </div>
+          <div class="stage">
+            <span class="date">6.4 - 6.10</span>
+            <strong>平销期 2</strong>
+            <p>复盘前段数据，补库存、补素材、修正价格表达。</p>
+          </div>
+          <div class="stage">
+            <span class="date">6.11 - 6.18</span>
+            <strong>冲刺期</strong>
+            <p>结合世界杯、端午、618 峰值，做最后爆发和价格保障。</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="play" class="section panel">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Playbook</p>
+            <h2>最核心的报名玩法</h2>
+          </div>
+          <span class="badge">立减折扣 / 一件直降</span>
+        </div>
+        <div class="grid two">
+          <article class="card play-card">
+            <span class="num">1</span>
+            <div>
+              <h3>立减折扣</h3>
+              <p>在商品报名价基础上，平台生效要求的立减折扣。文档中示例为 15%，优惠成本由商家承担。</p>
+              <p><strong>适合：</strong>毛利空间较高、希望获取大促标签和资源扶持的商品。</p>
+            </div>
+          </article>
+          <article class="card play-card">
+            <span class="num">2</span>
+            <div>
+              <h3>一件直降</h3>
+              <p>活动期间按商家填写的报名价直接售卖，让利成本由商家承担。</p>
+              <p><strong>适合：</strong>价格竞争力明确、库存充足、适合直接打爆的商品。</p>
+            </div>
+          </article>
+        </div>
+        <div class="grid two" style="margin-top:16px;">
+          <div class="callout">
+            活动商品在活动期会按商品维度自动生效包邮服务，特殊情形除外。
+          </div>
+          <div class="callout">
+            偏远地区不自动生效包邮：内蒙古、甘肃、青海、宁夏、新疆、西藏、海南、中国香港、中国澳门、中国台湾。
+          </div>
+        </div>
+      </section>
+
+      <section id="signup" class="section panel">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Signup Links</p>
+            <h2>报名入口与链接</h2>
+          </div>
+          <span class="badge">优先以抖店后台展示为准</span>
+        </div>
+        <div class="link-grid">
+          <article class="link-card">
+            <strong>618 立减折扣 / 一件直降报名</strong>
+            <p>原飞书文档未给出独立 URL，按抖店后台活动入口进入，选择 618 官方大促活动后提报商品。</p>
+            <div class="route">抖店后台 -> 营销活动 -> 活动广场 -> 官方大促活动</div>
+            <div class="link-actions">
+              <a class="pill-link neutral" href="https://fxg.jinritemai.com/" target="_blank" rel="noopener noreferrer">打开抖店后台</a>
+            </div>
+          </article>
+
+          <article class="link-card">
+            <strong>新商阶梯结算激励报名</strong>
+            <p>适用于符合条件的新商；必须在入驻成功后 30 天内主动报名，逾期即使达成任务也可能无法获得激励。</p>
+            <div class="link-actions">
+              <a class="pill-link" href="https://fxg.jinritemai.com/growth/activity-task?taskCode=STP7623655355793735723&source=doudian_pc_2026_04_15" target="_blank" rel="noopener noreferrer">PC 端报名</a>
+              <a class="pill-link" href="https://fxg.jinritemai.com/growth/activity-task?taskCode=STP7623655355793735723&source=doudian_app_2026_04_15" target="_blank" rel="noopener noreferrer">App 端报名</a>
+            </div>
+          </article>
+
+          <article class="link-card">
+            <strong>商品卡免佣报名</strong>
+            <p>全年只需报名一次；完成当月任务后，可享次月结算的商品卡订单实时免佣，具体以后台规则为准。</p>
+            <div class="link-actions">
+              <a class="pill-link" href="https://fxg.jinritemai.com/ffa/growth-merchant/rights?autoCommissionSign=1" target="_blank" rel="noopener noreferrer">一键报名</a>
+              <a class="pill-link neutral" href="https://fxg.jinritemai.com/ffa/growth-merchant/rights?showCommissionDrawer=1" target="_blank" rel="noopener noreferrer">查看任务</a>
+            </div>
+          </article>
+
+          <article class="link-card">
+            <strong>运费险补贴领取</strong>
+            <p>首次入驻的新商家，通过指定活动链接开通运费险后，动销 1 单有机会享 30 天内 100 单运费险免单。</p>
+            <div class="link-actions">
+              <a class="pill-link" href="https://center.baohuaxia.com/index/common_activity/ATDX10025?entry_from=855" target="_blank" rel="noopener noreferrer">电脑端领取</a>
+              <a class="pill-link" href="https://center.baohuaxia.com/h5/common-activity?activityID=ATDX10025&entry_from=856" target="_blank" rel="noopener noreferrer">手机端领取</a>
+            </div>
+          </article>
+
+          <article class="link-card">
+            <strong>行业直播间奖励计划</strong>
+            <p>商家直播玩法的报名路径在后台，不是固定公开链接；进入对应官方大促活动后选择行业直播间奖励计划。</p>
+            <div class="route">抖店后台 -> 流量 -> 营销活动 -> 活动广场 -> 官方大促活动 -> 行业直播间奖励计划</div>
+            <div class="link-actions">
+              <a class="pill-link neutral" href="https://fxg.jinritemai.com/" target="_blank" rel="noopener noreferrer">打开抖店后台</a>
+            </div>
+          </article>
+
+          <article class="link-card">
+            <strong>精选联盟达人合作</strong>
+            <p>用于创建达人带货计划，适合有利润空间、佣金机制和履约能力的商品。</p>
+            <div class="route">抖店后台 -> 营销 -> 精选联盟</div>
+            <div class="link-actions">
+              <a class="pill-link neutral" href="https://fxg.jinritemai.com/" target="_blank" rel="noopener noreferrer">打开抖店后台</a>
+            </div>
+          </article>
+        </div>
+        <div class="callout danger" style="margin-top:16px;">
+          注意：活动入口、报名资格、任务状态和奖励金额以抖店后台最终展示为准。不要通过非官方第三方代报名或代领奖。
+        </div>
+      </section>
+
+      <section class="section panel">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Resources</p>
+            <h2>报名后可能获得的资源</h2>
+          </div>
+          <span class="badge">先报名，才有资格</span>
+        </div>
+        <div class="grid four">
+          <div class="card"><strong>消费券</strong><p>商品可使用平台消费券，增强转化。</p></div>
+          <div class="card"><strong>搜索流量</strong><p>抖音搜索、商城搜索优先推荐。</p></div>
+          <div class="card"><strong>猜你喜欢</strong><p>抖音商城首页猜你喜欢推荐。</p></div>
+          <div class="card"><strong>联盟选品</strong><p>有机会被达人和联盟优先看到。</p></div>
+          <div class="card"><strong>货补/加补</strong><p>有机会获得频道货补、平台补贴。</p></div>
+          <div class="card"><strong>会场榜单</strong><p>有机会进入大促会场和榜单。</p></div>
+          <div class="card"><strong>全域传播</strong><p>可能参与开屏、达人种草等传播。</p></div>
+          <div class="card"><strong>活动标签</strong><p>获得大促优惠氛围和商品标签。</p></div>
+        </div>
+      </section>
+
+      <section id="price" class="section panel">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Pricing</p>
+            <h2>立减折扣和价格校验</h2>
+          </div>
+          <span class="badge">避免虚高价</span>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>商品活动价</th>
+                <th>优惠金额取整规则</th>
+                <th>示例</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>活动价 &gt; 100 元</td>
+                <td>向上取整到个位</td>
+                <td>288 元 * 15% = 43.2 元，取整为 44 元，到手价 244 元。</td>
+              </tr>
+              <tr>
+                <td>10 元 &lt; 活动价 &lt;= 100 元</td>
+                <td>向上取整到 1 位小数</td>
+                <td>28.1 元 * 15% = 4.215 元，取整为 4.3 元，到手价 23.8 元。</td>
+              </tr>
+              <tr>
+                <td>活动价 &lt;= 10 元</td>
+                <td>向上取整到 2 位小数</td>
+                <td>5.12 元 * 15% = 0.768 元，取整为 0.77 元，到手价 4.35 元。</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="grid two" style="margin-top:16px;">
+          <div class="callout danger">
+            报名价要满足活动校验价要求，不得虚构原价、虚构折扣、标高价再打折或活动期临时涨价。
+          </div>
+          <div class="callout">
+            报名前先把活动价、折扣、包邮、退货率、投流成本计入毛利，确认卖得越多不是亏得越多。
+          </div>
+        </div>
+      </section>
+
+      <section id="supply" class="section panel">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Supply</p>
+            <h2>选品供给策略</h2>
+          </div>
+          <span class="badge">小商家不铺大盘</span>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>商品层级</th>
+                <th>建议动作</th>
+                <th>可能资源</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>全网尖货</td>
+                <td>重点备货，确保库存和价格竞争力，100% 报入大促。</td>
+                <td>TOP 级流量扶持、爆款会场、平台补贴。</td>
+              </tr>
+              <tr>
+                <td>爆款品</td>
+                <td>做节点爆款、新品机制设计、货品储备。</td>
+                <td>榜单、领券会场加码曝光、达人优先选品。</td>
+              </tr>
+              <tr>
+                <td>立减直降池</td>
+                <td>符合门槛的商品应报尽报。</td>
+                <td>大促标签、猜你喜欢、搜索曝光、领券会场。</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="grid two" style="margin-top:16px;">
+          <ul class="checklist">
+            <li>选 1-3 个主推款，保证库存、价格和发货速度。</li>
+            <li>选 3-10 个辅助款，用于凑单、复购、关联销售。</li>
+            <li>礼品、季节性、节日心智商品优先进入活动池。</li>
+          </ul>
+          <ul class="checklist">
+            <li>减少长发货周期商品，活动期优先卖现货。</li>
+            <li>报名现货、爆款、库存充足、价格有竞争力的商品。</li>
+            <li>重点关注 520、618、世界杯、端午、父亲节相关商品。</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="content" class="section panel">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Content</p>
+            <h2>直播和短视频打法</h2>
+          </div>
+          <span class="badge">内容承接流量</span>
+        </div>
+        <div class="grid two">
+          <article class="card">
+            <h3>直播：固定时段，讲透主推款</h3>
+            <ul class="checklist">
+              <li>每天固定开播，不要临时开播。</li>
+              <li>脚本围绕活动价、券后价、库存、发货、售后保障。</li>
+              <li>活动期优先挂主推款和高转化款，不频繁换品。</li>
+              <li>预算有限时，先保证直播时长和讲解质量，再考虑投流。</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>短视频：提前蓄水，不临时现拍</h3>
+            <ul class="checklist">
+              <li>挂车短视频用于商品成交。</li>
+              <li>直播引流短视频用于开播前 0-7 日预热。</li>
+              <li>短视频商品需成功报名 618，并符合平台基础规则。</li>
+              <li>可用 AIGC 工具提效，但价格和履约承诺必须真实。</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="new-merchant" class="section panel">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">New Merchant</p>
+            <h2>新商政策重点</h2>
+          </div>
+          <span class="badge">以后台审核为准</span>
+        </div>
+        <div class="callout" style="margin-bottom:16px;">
+          个体工商户主体开的抖店不等同于“个人店”。是否符合政策，要以抖店后台活动页和平台审核为准。
+        </div>
+        <div class="grid two">
+          <article class="card">
+            <h3>阶梯结算激励</h3>
+            <p>入驻成功后 30 天内主动报名，90 天内同时完成结算 GMV 目标和必做任务，可获得千川立减红包。</p>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>90 天累计结算 GMV</th><th>红包</th></tr></thead>
+                <tbody>
+                  <tr><td>30 万 - 100 万元</td><td>5,000 元</td></tr>
+                  <tr><td>100 万 - 200 万元</td><td>10,000 元</td></tr>
+                  <tr><td>200 万 - 500 万元</td><td>30,000 元</td></tr>
+                  <tr><td>500 万 - 1000 万元</td><td>50,000 元</td></tr>
+                  <tr><td>1000 万元以上</td><td>100,000 元起</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+          <article class="card">
+            <h3>运营任务激励</h3>
+            <p>自动参与，入驻成功后 45 天内完成自播、联盟、商品卡、短视频、推广等任务，完成后 T+1 校验并发放。</p>
+            <ul class="checklist">
+              <li>自播：45 小时/90 小时。</li>
+              <li>商品卡：300 单或 10 万 GMV；900 单或 20 万 GMV。</li>
+              <li>短视频：45 条挂车并推广 5 条，或发布 90 条。</li>
+              <li>推广：累计广告消耗 9,000 元或 20,000 元。</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="checklist" class="section panel">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Checklist</p>
+            <h2>14 天准备清单</h2>
+          </div>
+          <span class="badge">按天推进</span>
+        </div>
+        <div class="day-plan">
+          <article class="card">
+            <strong>第 1-2 天：资格和报名</strong>
+            <p>确认店铺类型、类目、保证金、体验分；查看 618 报名入口；新商确认是否需要 30 天内报名激励。</p>
+          </article>
+          <article class="card">
+            <strong>第 3-5 天：选品和定价</strong>
+            <p>选主推款和辅助款，逐个计算活动价、让利、包邮、投流、退款后的真实毛利。</p>
+          </article>
+          <article class="card">
+            <strong>第 6-8 天：库存和履约</strong>
+            <p>确认现货库存，减少长周期商品，明确发货时效、售后地址、客服话术。</p>
+          </article>
+          <article class="card">
+            <strong>第 9-14 天：内容和上线检查</strong>
+            <p>准备主图、详情页、短视频和直播脚本；检查标签、优惠、券、包邮、库存和发货模板。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section panel">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Daily Review</p>
+            <h2>活动期每天看什么</h2>
+          </div>
+          <span class="badge">用数据修正动作</span>
+        </div>
+        <div class="metric-list">
+          <div class="metric"><strong>商品曝光</strong><span>判断是否拿到活动流量；曝光低先检查报名、标题、主图和内容。</span></div>
+          <div class="metric"><strong>点击率</strong><span>判断主图、价格表达和卖点是否吸引人。</span></div>
+          <div class="metric"><strong>转化率</strong><span>检查详情页、评价、优惠、客服和售后承诺。</span></div>
+          <div class="metric"><strong>库存</strong><span>防止爆单后缺货，库存低及时限量、补货或下架。</span></div>
+          <div class="metric"><strong>发货时效</strong><span>影响体验分和活动资格，每天清理发货预警。</span></div>
+          <div class="metric"><strong>退款客诉</strong><span>高退款和客诉可能导致活动资格受限。</span></div>
+          <div class="metric"><strong>体验分</strong><span>新商激励和流量权益的重要门槛，保持不低于 70 分。</span></div>
+          <div class="metric"><strong>现金流</strong><span>关注包邮、退货、投流和补货带来的资金压力。</span></div>
+        </div>
+      </section>
+
+      <section id="risk" class="section panel">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Risk</p>
+            <h2>风险红线</h2>
+          </div>
+          <span class="badge">失败关闭</span>
+        </div>
+        <div class="grid two">
+          <ul class="checklist">
+            <li>不要刷单、刷粉、刷评价。</li>
+            <li>不要虚假交易或虚假宣传。</li>
+            <li>不要使用插件、外挂、模拟器等非法工具。</li>
+            <li>不要售卖假货或侵权商品。</li>
+          </ul>
+          <ul class="checklist">
+            <li>不要在直播间、短视频标题/封面/内容中违反广告法或平台规则。</li>
+            <li>不要无故拒绝售后、设置异常售后地址或消极服务。</li>
+            <li>不要转让平台权益或奖励资格。</li>
+            <li>不要相信非官方第三方代发奖励、代通知、代报名。</li>
+          </ul>
+        </div>
+        <div class="callout danger" style="margin-top:16px;">
+          平台有权限制或取消活动资格、暂停发放或追回奖励、限制提现、封禁账号或限制再次注册。
+        </div>
+      </section>
+
+      <section class="section panel final-plan">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Minimum Plan</p>
+            <h2>人手和预算有限时，就按这个顺序做</h2>
+          </div>
+          <span class="badge">最小可执行方案</span>
+        </div>
+        <ol class="steps">
+          <li>报名 618 立减折扣或一件直降。</li>
+          <li>只推 1-3 个现货、有毛利、有价格竞争力的商品。</li>
+          <li>做好包邮、库存、发货和客服。</li>
+          <li>每天固定直播，主讲主推款。</li>
+          <li>每天发布或复用短视频，引流到直播间和商品卡。</li>
+          <li>用抖音电商罗盘看曝光、点击、转化、退款。</li>
+          <li>确保体验分不低于 70 分。</li>
+        </ol>
+      </section>
+
+      <footer class="footer">
+        资料来源：飞书 Wiki《抖音电商618大促及新商政策宣讲》。本页面为个体户商家阅读版整理，活动资格、入口、审核和奖励发放以抖店后台及官方规则为准。
+      </footer>
+    </main>
+  </div>
+
+  <button class="print-button" type="button" onclick="window.print()">打印 / 导出 PDF</button>
+</body>
+</html>
